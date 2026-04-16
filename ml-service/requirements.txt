@@ -1,0 +1,35 @@
+# CivicPulse AI Service - Python Dependencies with LLaVA
+# All packages are free and open-source
+
+# Deep Learning Framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Vision-Language Models (LLaVA)
+transformers>=4.35.0
+accelerate>=0.24.0
+sentencepiece>=0.1.99
+protobuf>=3.20.0
+
+# Pre-trained Models
+sentence-transformers>=2.2.0
+
+# API Framework
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+python-multipart>=0.0.6
+
+# Image Processing
+Pillow>=10.0.0
+opencv-python>=4.5.0
+
+# Utilities
+numpy>=1.24.0
+scipy>=1.9.0
+
+# Note: First run will download models (~8GB total with LLaVA)
+# - Sentence-BERT: ~80MB
+# - CLIP: ~600MB
+# - LLaVA 1.5: ~7GB (for vision-based text enhancement)
+# Models are cached locally and work offline after download
+# Using >= allows pip to install latest compatible versions

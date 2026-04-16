@@ -1,0 +1,20 @@
+# CivicPulse AI Service - Lightweight for Railway
+# Optimized for Railway free tier deployment
+
+# API Framework
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+python-multipart>=0.0.6
+
+# Image Processing
+Pillow>=10.0.0
+
+# Lightweight ML (CPU-only, no GPU dependencies)
+sentence-transformers>=2.2.0
+
+# Utilities
+numpy>=1.24.0
+
+# Note: This is a lightweight version for Railway deployment
+# Full ML features with PyTorch/transformers removed to fit free tier limits
+# API endpoints will return simplified responses

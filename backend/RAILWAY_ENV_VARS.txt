@@ -1,0 +1,31 @@
+# Environment Variables for Railway Backend
+
+After deployment, set these variables in Railway:
+
+## Method 1: Using Railway Dashboard
+1. Go to https://railway.app
+2. Click on your backend project
+3. Go to "Variables" tab
+4. Add each variable below
+
+## Method 2: Using Railway CLI
+Run these commands in: e:\Major\Project\backend
+
+```bash
+railway variables set MONGODB_URI="mongodb+srv://YOUR_USERNAME:YOUR_PASSWORD@YOUR_CLUSTER.mongodb.net/civicpulse"
+railway variables set JWT_SECRET="REPLACE_WITH_STRONG_RANDOM_SECRET"
+railway variables set JWT_EXPIRES_IN="7d"
+railway variables set CLOUDINARY_CLOUD_NAME="YOUR_CLOUDINARY_CLOUD_NAME"
+railway variables set CLOUDINARY_API_KEY="YOUR_CLOUDINARY_API_KEY"
+railway variables set CLOUDINARY_API_SECRET="YOUR_CLOUDINARY_API_SECRET"
+railway variables set CORS_ORIGINS="https://YOUR_APP_DOMAIN"
+railway variables set NODE_ENV="production"
+railway variables set OPENROUTE_API_KEY="YOUR_OPENROUTESERVICE_API_KEY"
+```
+
+## IMPORTANT:
+- Replace YOUR_USERNAME, YOUR_PASSWORD, YOUR_CLUSTER with your actual MongoDB Atlas credentials
+- Update CLOUDINARY_API_SECRET with your actual Cloudinary secret (check backend/.env)
+
+## After Setting Variables:
+The backend will automatically redeploy with the new environment variables.

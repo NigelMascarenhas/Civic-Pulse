@@ -1,0 +1,59 @@
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+*.env
+
+# Firebase credentials
+backend/config/firebase-adminsdk.json
+firebase-adminsdk.json
+*-firebase-adminsdk-*.json
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Build outputs
+android/app/build/
+android/.gradle/
+ios/build/
+build/
+dist/
+*.apk
+*.ipa
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ML service temp files
+ml-service/temp_uploads/
+ml-service/.cache/
+ml-service/*.pt
+ml-service/*.bin
+
+# Backend uploads
+backend/uploads/
+
+# Misc
+.cache/
+*.bak
